@@ -22,12 +22,14 @@ I specialize in:
 - 🐳 Dockerized Environments & DevOps fundamentals
 - 📬 Email/notification engines & custom CRM logic
 - ⚡ Event-driven systems with Kafka
+- 
 
 Currently exploring:
 
 - Distributed architectures  
 - Cloud-native microservices  
-- High-performance automation systems  
+- High-performance automation systems
+- Fintech Domain
 
 📨 **Reach me** → *jerumehlawrence@gmail.com*
 
@@ -41,6 +43,7 @@ Currently exploring:
 - **REST API Design**
 - **Microservices Architecture**
 - **Event-Driven Design (Kafka)**
+- **Building Modular monolith apps**
 
 ### **Automation & Workflow Orchestration**
 - **n8n (flow-to-flow communication, DB triggers, email automation)**
@@ -98,13 +101,13 @@ A full backend architecture (Node.js + PostgreSQL + n8n) built to mimic and impr
 
 ---
 
-### 🔹 Microservices with Java & Spring Boot
-- Authentication service  
-- Wallet service  
-- Contributor system  
-- Notification service  
+### 🔹 Ficmart Payment Gateway service
+- Authorize payment  
+- Link Cards and payment providers for transaction Automation 
+- System Design thinking for Resilient 
+- Add webhook to track transaction state  
 - Dockerized & orchestrated  
-- Kafka-based communication  
+- Kafka-based Event-Bus communication between modules.  
 
 ---
 
